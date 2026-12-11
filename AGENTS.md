@@ -1,5 +1,9 @@
 # ndrstnd agent guide
 
+## Git workflow
+
+- Always work on the main branch. Do not create other branches or worktrees unless the user explicitly asks for it.
+
 ## Product intent
 
 ndrstnd helps a human understand a coding agent’s changes. It is a comprehension tool, not a code-critique tool: make the implementation story, decisions, risks, test coverage, and supporting evidence easy to read before making suggestions about the code.
